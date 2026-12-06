@@ -1,0 +1,42 @@
+{
+	"schemaVersion": 1,
+	"id": "nikoscit",
+	"version": "1.0.0+mc26.3-beta.1",
+	"name": "Niko's CIT",
+	"description": "Client-side CIT system that applies custom item textures and models from resource packs based on name, durability and enchantments.",
+	"authors": [
+		"Niko"
+	],
+	"contact": {
+		"homepage": "https://github.com/NikoWorks175/Niko-s-CIT",
+		"sources": "https://github.com/NikoWorks175/Niko-s-CIT",
+		"issues": "https://github.com/NikoWorks175/Niko-s-CIT/issues"
+	},
+	"license": "AGPL 3.0",
+	"icon": "assets/nikoscit/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.niko.cit.NikosCIT"
+		],
+		"client": [
+			"com.niko.cit.NikosCITClient"
+		]
+	},
+	"mixins": [
+		"nikoscit.mixins.json",
+		{
+			"config": "nikoscit.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
