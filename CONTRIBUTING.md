@@ -169,7 +169,8 @@ The following resources can help contributors set up their development environme
 - [Git Documentation](https://git-scm.com/doc)
 - [GitHub Desktop](https://desktop.github.com/)
 
-**Note:** Niko’s CIT targets Java 25 and Minecraft 26.3. Always check the project's development configuration before choosing a Java version or Fabric dependency.
+>[!IMPORTANT]
+>Niko’s CIT targets Java 25 and Minecraft 26.3. Always check the project's development configuration before choosing a Java version or Fabric dependency.
 
 ## What not to do
 
